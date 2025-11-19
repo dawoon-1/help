@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "141098676209",
+    "project_id": "javaclassproject-19ed5",
+    "storage_bucket": "javaclassproject-19ed5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:141098676209:android:84fe13f30fac9ea174de50",
+        "android_client_info": {
+          "package_name": "Java.Class.Project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXVGHgNFLEVFl9D-mGVRul2MG4RqReoCo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:141098676209:android:cf4df77d18feeedc74de50",
+        "android_client_info": {
+          "package_name": "com.example.javaproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXVGHgNFLEVFl9D-mGVRul2MG4RqReoCo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
